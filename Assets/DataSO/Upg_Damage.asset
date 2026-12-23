@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f32a3b6b047f6b94fb656f82d6acc321, type: 3}
+  m_Name: Upg_Damage
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeDataSO
+  upgradeName: Damage +10
+  description: Menambah damage peluru sebesar +10
+  upgradeType: 0
+  value: 10
+  cardColor: {r: 0.49803922, g: 0.11372549, b: 0.11372549, a: 1}
